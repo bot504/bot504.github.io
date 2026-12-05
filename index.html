@@ -170,9 +170,19 @@ html[dir=rtl] .st:after{background:linear-gradient(270deg,var(--line),transparen
 .w{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:20px;background:linear-gradient(160deg,rgba(0,209,193,.08),rgba(16,24,40,.5));border:1px solid var(--line)}
 .w .ic{width:44px;height:44px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;font-size:21px;background:rgba(0,209,193,.14)}
 .w b{display:block;font-size:15px}.w span{font-size:13px;color:var(--muted);line-height:1.7}
+.wks{display:grid;gap:10px}
+.wk{border-radius:20px;background:linear-gradient(160deg,rgba(0,209,193,.08),rgba(16,24,40,.5));border:1px solid var(--line);overflow:hidden}
+.wkh{width:100%;display:flex;align-items:center;gap:12px;padding:14px;background:none;border:0;color:inherit;font-family:inherit;text-align:start;cursor:pointer}
+.wkh .ic{width:44px;height:44px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;font-size:21px;background:rgba(0,209,193,.14)}
+.wkh b{display:block;font-size:15.5px}.wkh small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.wka{width:22px;height:22px;margin-inline-start:auto;flex:none;fill:none;stroke:var(--gold);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.wk.on .wka{transform:rotate(180deg)}
+.wkb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}.wk.on .wkb{grid-template-rows:1fr}.wkb>div{overflow:hidden}
+.wkb .work{padding:0 10px 10px}.wkb .w{background:rgba(5,7,13,.35)}
 
 /* المشاريع */
-.prj{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:4px 16px 10px;scrollbar-width:none}
+.prj{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:4px 0 10px;scrollbar-width:none}
+.prj:before,.prj:after{content:"";flex:0 0 calc(11% - 12px)} /* أول وآخر كارت يقفوا في النص */
 .prj::-webkit-scrollbar{display:none}
 .pc{flex:0 0 78%;scroll-snap-align:center;border-radius:24px;overflow:hidden;background:#0b1220;border:1px solid var(--line);text-decoration:none;color:inherit;display:flex;flex-direction:column}
 .pc .pv{height:190px;position:relative;background:var(--pg) center top/cover no-repeat;display:flex;align-items:center;justify-content:center;font-size:58px}
@@ -184,8 +194,16 @@ html[dir=rtl] .st:after{background:linear-gradient(270deg,var(--line),transparen
 .pc .pt u{text-decoration:none;font-size:12.5px;font-weight:700;color:var(--teal);margin-top:4px}
 
 /* المعرض */
-.flow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 22% 26px;margin:0 -16px;perspective:900px;scrollbar-width:none}
+.flow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 0 26px;margin:0 -16px;perspective:900px;scrollbar-width:none}
 .flow::-webkit-scrollbar{display:none}
+.flow:before,.flow:after{content:"";flex:0 0 calc((100% - min(56%,210px))/2 - 14px)}
+/* السحب بالماوس والأسهم على الكمبيوتر */
+.car{position:relative}.car>.prj,.car>.flow{overscroll-behavior-x:contain}
+.car.drag>*{cursor:grabbing;user-select:none}
+.cara{display:none;position:absolute;top:50%;z-index:3;width:40px;height:40px;margin-top:-20px;border-radius:50%;border:1px solid var(--line);background:rgba(5,7,13,.8);color:var(--gold);cursor:pointer;align-items:center;justify-content:center;transition:opacity .2s}
+.cara svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.cara.l{left:-6px}.cara.r{right:-6px}.cara[disabled]{opacity:.25;cursor:default}
+@media (hover:hover) and (pointer:fine){.cara{display:flex}.car>.prj,.car>.flow{cursor:grab}}
 .fp{flex:0 0 56%;max-width:210px;scroll-snap-align:center;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:10px;align-items:center;transition:transform .25s ease-out,opacity .25s;transform:rotateY(var(--fy,0deg)) scale(var(--fs,1));opacity:var(--fo,1)}
 .fp .ph{width:100%;aspect-ratio:1/2;border-radius:28px;padding:6px;background:#020409;border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 40px rgba(0,0,0,.6),0 0 30px rgba(0,209,193,.12);position:relative}
 .fp .ph:before{content:"";position:absolute;top:11px;left:50%;transform:translateX(-50%);width:36%;height:12px;border-radius:10px;background:#020409;z-index:2}
@@ -514,20 +532,22 @@ html[data-keys="3"] #swipe{bottom:calc(100px + env(safe-area-inset-bottom))}
     <button class="key k-sv" type="button" id="saveBtn"><span class="ki"><svg viewBox="0 0 24 24"><path d="M15 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2zm9 4c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4z"/></svg></span><span data-ar="احفظني" data-en="Save me"></span></button>
   </nav>
 
-  <!-- 6. الصفوف -->
-  <div class="rows">
-    <a class="row dlOpen" href="#dallal"><img src="img/dallal.webp" alt="" width="34" height="34" loading="lazy"><span><span data-ar="دلّال — CRM للعقارات" data-en="Dallal — Real-estate CRM"></span><small data-ar="متاح للاشتراك" data-en="Available to subscribe"></small></span></a>
-    <a class="row" href="https://t.me/AsBot_alerts_bot" data-app="tg://resolve?domain=AsBot_alerts_bot"><img src="img/asbot1.webp" alt="" width="34" height="34" loading="lazy"><span><span data-ar="بوت التداول AsBot" data-en="AsBot trading bot"></span><small>@AsBot_alerts_bot</small></span></a>
-    <a class="row" href="https://t.me/aswanyteam1" data-app="tg://resolve?domain=aswanyteam1"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.6 13.3 2 11.9c-1-.3-1-1 .2-1.5l18.2-7c.8-.3 1.6.2 1.5 1z"/></svg></span><span><span data-ar="قناة Aswany Team" data-en="Aswany Team channel"></span><small>t.me/aswanyteam1</small></span></a>
-    <button class="row" type="button" id="copyNum"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span><span><span data-ar="نسخ رقم الموبايل" data-en="Copy phone number"></span><small>01070804071</small></span></button>
-  </div>
-
   <!-- 7. شغلي -->
   <section class="rv"><div class="st" data-ar="شغلي" data-en="My work"></div>
-    <div class="work">
-      <div class="w"><div class="ic">🤖</div><div><b data-ar="بوتات تداول آلية" data-en="Automated trading bots"></b><span data-ar="بوتات بلغة بايثون على ميتاتريدر ٥، منها بوت متخصص في البيتكوين، بإدارة مخاطر صارمة." data-en="Python bots on MetaTrader 5, including a dedicated Bitcoin bot, with strict risk management."></span></div></div>
-      <div class="w"><div class="ic">📊</div><div><b data-ar="مؤشرات مخصصة" data-en="Custom indicators"></b><span data-ar="مؤشرات بمفاهيم السيولة وهيكل السوق، معمولة على مقاس استراتيجيتك." data-en="Smart-money and market-structure indicators built around your strategy."></span></div></div>
-      <div class="w"><div class="ic">⚙️</div><div><b data-ar="تحويل استراتيجيتك لنظام" data-en="Strategy to system"></b><span data-ar="عندك استراتيجية يدوي؟ أحولهالك لنظام آلي مع اختبار على بيانات تاريخية." data-en="Have a manual strategy? I'll automate it and backtest it on historical data."></span></div></div>
+    <div class="wks">
+      <div class="wk"><button class="wkh" type="button" aria-expanded="false"><span class="ic">📈</span><span><b data-ar="شغلي في التداول" data-en="My trading work"></b><small data-ar="بوتات، ومؤشرات، وأنظمة آلية" data-en="Bots, indicators and automated systems"></small></span><svg class="wka" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="wkb"><div><div class="work">
+          <div class="w"><div class="ic">🤖</div><div><b data-ar="بوتات تداول آلية" data-en="Automated trading bots"></b><span data-ar="بوتات بلغة بايثون على ميتاتريدر ٥، منها بوت متخصص في البيتكوين، بإدارة مخاطر صارمة." data-en="Python bots on MetaTrader 5, including a dedicated Bitcoin bot, with strict risk management."></span></div></div>
+          <div class="w"><div class="ic">📊</div><div><b data-ar="مؤشرات مخصصة" data-en="Custom indicators"></b><span data-ar="مؤشرات بمفاهيم السيولة وهيكل السوق، معمولة على مقاس استراتيجيتك." data-en="Smart-money and market-structure indicators built around your strategy."></span></div></div>
+          <div class="w"><div class="ic">⚙️</div><div><b data-ar="تحويل استراتيجيتك لنظام" data-en="Strategy to system"></b><span data-ar="عندك استراتيجية يدوي؟ أحولهالك لنظام آلي مع اختبار على بيانات تاريخية." data-en="Have a manual strategy? I'll automate it and backtest it on historical data."></span></div></div>
+        </div></div></div></div>
+      <div class="wk"><button class="wkh" type="button" aria-expanded="false"><span class="ic">💻</span><span><b data-ar="شغلي كمبرمج" data-en="My work as a developer"></b><small data-ar="ببني أي سيستم للبيزنس" data-en="I build any system for a business"></small></span><svg class="wka" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="wkb"><div><div class="work">
+          <div class="w"><div class="ic">🏢</div><div><b data-ar="أنظمة إدارة للبيزنس" data-en="Business management systems"></b><span data-ar="زي «دلّال» CRM للعقارات، وسيستم للكافيه. شغلك كله في مكان واحد." data-en="Like Dallal, a real-estate CRM, and a café system. All your work in one place."></span></div></div>
+          <div class="w"><div class="ic">📱</div><div><b data-ar="تطبيقات حجز" data-en="Booking apps"></b><span data-ar="لمحلك أو نشاطك. بتتثبّت على موبايل الزبون، ويحجز منها في ثواني." data-en="For your shop or business. Installs on the customer’s phone, booking in seconds."></span></div></div>
+          <div class="w"><div class="ic">💬</div><div><b data-ar="بوتات تليجرام" data-en="Telegram bots"></b><span data-ar="بترد على عملاءك طول اليوم، وبتسجّل طلباتهم، وبتبلّغك أول بأول." data-en="Reply to your customers all day, log their requests and alert you instantly."></span></div></div>
+          <div class="w"><div class="ic">🪪</div><div><b data-ar="صفحات تعريف ذكية + NFC" data-en="Smart profile pages + NFC"></b><span data-ar="صفحة باسمك زي دي، بتفتح بلمسة كارت أو تاج NFC." data-en="A page with your name like this one, opened with a tap of an NFC card or tag."></span></div></div>
+        </div></div></div></div>
     </div>
   </section>
 
@@ -727,7 +747,7 @@ html[data-keys="3"] #swipe{bottom:calc(100px + env(safe-area-inset-bottom))}
 
 <script>
 var LAB=false;
-var BUILD='202612050345'; /* بيتغيّر مع كل رفع، والصفحة المفتوحة بتعرف إن فيه نسخة جديدة */ /* لوحة المعاينة: تتقفل قبل الرفع */
+var BUILD='202612050430'; /* بيتغيّر مع كل رفع، والصفحة المفتوحة بتعرف إن فيه نسخة جديدة */ /* لوحة المعاينة: تتقفل قبل الرفع */
 var L='ar';
 var KM={wa:'201070804071',api:'https://script.google.com/macros/s/AKfycbw9Vvkt-F3L26bCXiLAbSN2984ierqxCQNHcdG8vHZdAjcNYV335GxcDNjMo1_q0QCmHg/exec',media:[],
  status:{mode:'auto',from:10,to:24,on:['متاح للرد دلوقتي','Available to reply now'],off:['هرد عليك من الساعة ١٠ الصبح',"I'll reply from 10 AM"]},
@@ -918,6 +938,30 @@ document.querySelectorAll('.qrOpen').forEach(function(b){var t=null,long=false;
  b.addEventListener('pointerdown',function(){long=false;t=setTimeout(function(){long=true;buzz([20,40,20]);location.hash='#admin'},1200)});
  ['pointerup','pointerleave','pointercancel'].forEach(function(ev){b.addEventListener(ev,function(){clearTimeout(t)})});
  b.addEventListener('click',function(){if(long)return;needQR();$('qrSh').classList.add('on');buzz(8)})});
+/* ---------- الكروت اللي بتتسحب: صباع، ماوس، وأسهم ---------- */
+function carousel(el){
+ var box=document.createElement('div');box.className='car';el.parentNode.insertBefore(box,el);box.appendChild(el);
+ var mk=function(c,d){var b=document.createElement('button');b.type='button';b.className='cara '+c;b.setAttribute('aria-label',c=='l'?'←':'→');b.innerHTML='<svg viewBox="0 0 24 24"><path d="'+d+'"/></svg>';box.appendChild(b);return b};
+ var bl=mk('l','M15 6l-6 6 6 6'),br=mk('r','M9 6l6 6-6 6');
+ var kids=function(){return [].filter.call(el.children,function(k){return k.offsetWidth})};
+ var cur=function(){var r=el.getBoundingClientRect(),c=r.left+r.width/2,best=0,bd=1e9;kids().forEach(function(k,i){var b=k.getBoundingClientRect(),d=Math.abs(b.left+b.width/2-c);if(d<bd){bd=d;best=i}});return best};
+ var go=function(i){var ks=kids();if(!ks.length)return;i=Math.max(0,Math.min(ks.length-1,i));var r=el.getBoundingClientRect(),b=ks[i].getBoundingClientRect();el.scrollBy({left:(b.left+b.width/2)-(r.left+r.width/2),behavior:'smooth'})};
+ var side=function(dx){var ks=kids(),i=cur();var nx=ks[i+1]&&ks[i+1].getBoundingClientRect(),me=ks[i]&&ks[i].getBoundingClientRect();if(!nx||!me)return i;return (nx.left>me.left)==(dx>0)?i+1:i-1}; /* الكارت اللي في الناحية دي (يمين أو شمال، عربي أو إنجليزي) */
+ bl.onclick=function(){go(side(-1))};br.onclick=function(){go(side(1))};
+ var upd=function(){var m=el.scrollWidth-el.clientWidth,sl=Math.abs(el.scrollLeft);var rtl=getComputedStyle(el).direction=='rtl';var atS=sl<4,atE=sl>m-4;bl.disabled=rtl?atE:atS;br.disabled=rtl?atS:atE};
+ el.addEventListener('scroll',function(){requestAnimationFrame(upd)},{passive:true});window.addEventListener('resize',upd);setTimeout(upd,300);
+ if(window.MutationObserver)new MutationObserver(function(){setTimeout(upd,50)}).observe(el,{childList:true});
+ /* سحب بالماوس: الصباع بيستخدم سحب المتصفح نفسه */
+ var down=false,moved=0,x0=0,s0=0;
+ el.addEventListener('pointerdown',function(e){if(e.pointerType!='mouse'||e.button)return;down=true;moved=0;x0=e.clientX;s0=el.scrollLeft});
+ window.addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-x0;if(!moved&&Math.abs(dx)<6)return;if(!moved){box.classList.add('drag');el.style.scrollSnapType='none';el.style.scrollBehavior='auto'}moved=1;el.scrollLeft=s0-dx});
+ window.addEventListener('pointerup',function(){if(!down)return;down=false;if(!moved)return;box.classList.remove('drag');el.style.scrollBehavior='';el.style.scrollSnapType=''; /* المتصفح بيوقّف أقرب كارت في النص */setTimeout(function(){moved=0},0)});
+ el.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation()}},true);
+ el.addEventListener('dragstart',function(e){e.preventDefault()});
+}
+document.querySelectorAll('.prj,#gal').forEach(carousel);
+/* شغلي: كارت بيتفتح ويتقفل */
+document.querySelectorAll('.wkh').forEach(function(h){h.onclick=function(){var w=h.parentNode,on=!w.classList.contains('on');w.classList.toggle('on',on);h.setAttribute('aria-expanded',on)}});
 function dlShut(){$('dlSh').classList.remove('on');$('dlV').pause()}
 document.querySelectorAll('.dlOpen').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var v=$('dlV');if(!v.getAttribute('src'))v.src='videos/dallal.mp4';$('dlSh').classList.add('on');buzz(8);var pp=v.play();if(pp&&pp.catch)pp.catch(function(){})})});
 $('dlX').onclick=dlShut;$('dlSh').onclick=function(e){if(e.target==$('dlSh'))dlShut()};
@@ -953,7 +997,6 @@ function fx(){var c=$('fx'),x=c.getContext('2d'),W,H,P=[],touch=null,dpr=Math.mi
 /* ---------- زراير ولمسات ---------- */
 document.querySelectorAll('.key,.big,.row,.fab,.pr').forEach(function(b){b.addEventListener('pointerdown',function(){buzz(10)})});
 $('saveBtn').onclick=function(){var v=['BEGIN:VCARD','VERSION:3.0','N:Elaswany;Kareem;Mostafa;;','FN:Kareem Mostafa Elaswany','TITLE:Smart Business Systems & Automated Trading Developer','TEL;TYPE=CELL:+201070804071','URL:https://bot504.github.io','NOTE:InstaPay: karemaswany@instapay | Vodafone Cash: 01070804071','END:VCARD'].join('\r\n');var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([v],{type:'text/vcard'}));a.download='Kareem-Elaswany.vcf';document.body.appendChild(a);a.click();setTimeout(function(){a.remove()},1000)};
-$('copyNum').onclick=function(){cp('01070804071',L=='ar'?'تم نسخ الرقم':'Number copied')};
 $('cpIp').onclick=function(){cp('karemaswany@instapay',L=='ar'?'تم نسخ عنوان الدفع':'Payment address copied')};
 $('cpVf').onclick=function(){cp('01070804071',L=='ar'?'تم نسخ رقم المحفظة':'Wallet number copied')};
 $('qrIp').onclick=function(){var b=$('ipQr'),i=b.querySelector('img');if(!i.src)i.src=i.dataset.src;b.classList.toggle('on');buzz(8)};
