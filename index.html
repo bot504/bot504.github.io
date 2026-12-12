@@ -116,7 +116,8 @@ html[data-hero=a] .h-a,html[data-hero=b] .h-b,html[data-hero=c] .h-c{display:blo
 .sr .d.y{background:var(--gold);box-shadow:0 0 10px var(--gold)}
 .sr b{font-size:13.5px;display:block}.sr small{font-size:11.5px;color:var(--muted)}
 .sr em{margin-inline-start:auto;font:700 11px 'Inter';font-style:normal;color:#4ade80;direction:ltr}
-a.sr{color:inherit;text-decoration:none;cursor:pointer}.sr em s{text-decoration:none;color:var(--muted);font-weight:600}
+a.sr{color:inherit;text-decoration:none;cursor:pointer}
+.nm-naeem{font-family:'Aref Ruqaa',serif;color:#7fc59a;font-weight:700}.nm-naeem.lg{position:relative;z-index:1;font-size:64px;line-height:1.2} /* 🔒 لوجو نعيماً = الكلمة بخط رقعة أخضر */.sr em s{text-decoration:none;color:var(--muted);font-weight:600}
 .typed{font-size:16px;font-weight:800;line-height:1.8;margin:16px 0 4px;text-align:center;min-height:58px;white-space:pre-line}
 .typed:after{content:"|";color:var(--gold);animation:bl .8s infinite;margin-inline-start:2px}
 @keyframes bl{50%{opacity:0}}
@@ -453,6 +454,7 @@ html[data-keys="3"] #swipe{bottom:calc(100px + env(safe-area-inset-bottom))}
 #kmA .hint{display:block}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.in1,.nmx span{opacity:1;transform:none;filter:none}.rv{opacity:1;transform:none}.card3d{transition:none}}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&amp;text=%D9%86%D8%B9%D9%8A%D9%85%D8%A7%D9%8B&amp;display=swap">
 </head>
 <body>
 <div id="sp" aria-hidden="true"><div class="spi i1"></div><div class="spi i2"></div><div class="flash"></div><div class="spn"><span id="spT"></span><span class="ck v" id="spV"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 12.8C5.6 14.2 7.3 16.3 8.8 19.2C11.8 12.4 15.6 7.6 20.8 4"/></svg></span></div><button class="sk" type="button" id="spSkip"><span data-ar="تخطّي" data-en="Skip"></span><svg viewBox="0 0 24 24"><path d="M5 5l9 7-9 7zm10 0h3v14h-3z"/></svg></button></div>
@@ -509,10 +511,13 @@ html[data-keys="3"] #swipe{bottom:calc(100px + env(safe-area-inset-bottom))}
       <div style="display:grid;gap:6px"><div class="nmx" style="text-align:start">Kareem Mostafa<em>Elaswany<span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 12.8C5.6 14.2 7.3 16.3 8.8 19.2C11.8 12.4 15.6 7.6 20.8 4"/></svg></span></em></div><div class="chipz" style="justify-content:flex-start"><span data-ar="متداول" data-en="Trader"></span><span data-ar="مبرمج" data-en="Developer"></span></div></div></div>
     <div class="con in1" style="--d:2">
       <span class="cbgx" aria-hidden="true"></span><div class="bar"><i></i><i></i><i></i><span>kareem.systems — live</span></div>
-      <a class="sr dlOpen" href="#dallal"><span class="d"></span><div><b data-ar="دلّال" data-en="Dallal"></b><small data-ar="CRM للسماسرة والمكاتب العقارية" data-en="Real-estate CRM"></small></div><em>AVAILABLE</em></a>
-      <div class="sr"><span class="d"></span><div><b>AsBot</b><small data-ar="نظام تداول آلي · متحكم فيه من تيليجرام" data-en="Automated trading · controlled from Telegram"></small></div><em>RUNNING <s>(PRIVATE)</s></em></div>
-      <div class="sr"><span class="d"></span><div><b data-ar="المساعد الذكي" data-en="Smart assistant"></b><small>@AswanyAssist_bot</small></div><em>ONLINE</em></div>
-      <div class="sr"><span class="d y"></span><div><b data-ar="صديقي" data-en="Sadiqi"></b><small data-ar="مساعد صوتي على أندرويد" data-en="Android voice assistant"></small></div><em style="color:var(--gold)">BETA</em></div>
+      <!-- 🔒 (2026-12-12) المشاريع الحقيقية بس، من غير أسماء عملاء -->
+      <a class="sr" href="https://naeeman-seven.vercel.app"><span class="d"></span><div><b class="nm-naeem">نعيماً</b><small data-ar="نظام إدارة صالونات الحلاقة" data-en="Barbershop management system"></small></div><em>LIVE</em></a>
+      <a class="sr dlOpen" href="#dallal"><span class="d"></span><div><b data-ar="دلّال" data-en="Dallal"></b><small data-ar="CRM للمكاتب العقارية والسماسرة" data-en="CRM for real-estate offices and brokers"></small></div><em>LIVE</em></a>
+      <a class="sr" href="https://mawwel.pages.dev"><span class="d"></span><div><b data-ar="موّل" data-en="Mawwel"></b><small data-ar="إعلانات ممولة للمكاتب العقارية" data-en="Paid ads for real-estate offices"></small></div><em>LIVE</em></a>
+      <a class="sr" href="https://t.me/AswanyAssist_bot" data-app="tg://resolve?domain=AswanyAssist_bot"><span class="d"></span><div><b data-ar="المساعد الذكي" data-en="Smart assistant"></b><small>@AswanyAssist_bot</small></div><em>ONLINE</em></a>
+      <div class="sr"><span class="d"></span><div><b>AsBot</b><small data-ar="نظام تداول آلي" data-en="Automated trading system"></small></div><em>RUNNING <s>(PRIVATE)</s></em></div>
+      <div class="sr"><span class="d y"></span><div><b data-ar="صديقي" data-en="Sadiqi"></b><small data-ar="مساعد صوتي · لسه شغالين عليه" data-en="Voice assistant · still in the works"></small></div><em style="color:var(--gold)">SOON</em></div>
     </div>
     <p class="typed" id="typed"></p>
     <div class="after in1" style="--d:4">
@@ -522,7 +527,7 @@ html[data-keys="3"] #swipe{bottom:calc(100px + env(safe-area-inset-bottom))}
   </header>
 
   <!-- 4. النبذة -->
-  <p class="bio in1" style="--d:8" data-ar="بحوّل استراتيجيات التداول لأنظمة آلية بتشتغل بدقة وانضباط، من غير عواطف ومن غير تعب." data-en="I turn trading strategies into automated systems that run with precision and discipline — no emotions, no fatigue."></p>
+  <p class="bio in1" style="--d:8" data-ar="أي فكرة محتاجة برمجة وسيستم، بنحوّلها لنظام شغال، بهدوء وإتقان." data-en="Any idea that needs software and a system, we turn into one that works, calmly and precisely."></p>
 
   <!-- 5. الزراير -->
   <nav class="keys in1" style="--d:9">
@@ -532,33 +537,16 @@ html[data-keys="3"] #swipe{bottom:calc(100px + env(safe-area-inset-bottom))}
     <button class="key k-sv" type="button" id="saveBtn"><span class="ki"><svg viewBox="0 0 24 24"><path d="M15 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2zm9 4c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4z"/></svg></span><span data-ar="احفظني" data-en="Save me"></span></button>
   </nav>
 
-  <!-- 7. شغلي -->
-  <section class="rv"><div class="st" data-ar="شغلي" data-en="My work"></div>
-    <div class="wks">
-      <div class="wk"><button class="wkh" type="button" aria-expanded="false"><span class="ic">📈</span><span><b data-ar="شغلي في التداول" data-en="My trading work"></b><small data-ar="بوتات، ومؤشرات، وأنظمة آلية" data-en="Bots, indicators and automated systems"></small></span><svg class="wka" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-        <div class="wkb"><div><div class="work">
-          <div class="w"><div class="ic">🤖</div><div><b data-ar="بوتات تداول آلية" data-en="Automated trading bots"></b><span data-ar="بوتات بلغة بايثون على ميتاتريدر ٥، منها بوت متخصص في البيتكوين، بإدارة مخاطر صارمة." data-en="Python bots on MetaTrader 5, including a dedicated Bitcoin bot, with strict risk management."></span></div></div>
-          <div class="w"><div class="ic">📊</div><div><b data-ar="مؤشرات مخصصة" data-en="Custom indicators"></b><span data-ar="مؤشرات بمفاهيم السيولة وهيكل السوق، معمولة على مقاس استراتيجيتك." data-en="Smart-money and market-structure indicators built around your strategy."></span></div></div>
-          <div class="w"><div class="ic">⚙️</div><div><b data-ar="تحويل استراتيجيتك لنظام" data-en="Strategy to system"></b><span data-ar="عندك استراتيجية يدوي؟ أحولهالك لنظام آلي مع اختبار على بيانات تاريخية." data-en="Have a manual strategy? I'll automate it and backtest it on historical data."></span></div></div>
-        </div></div></div></div>
-      <div class="wk"><button class="wkh" type="button" aria-expanded="false"><span class="ic">💻</span><span><b data-ar="شغلي كمبرمج" data-en="My work as a developer"></b><small data-ar="ببني أي سيستم للبيزنس" data-en="I build any system for a business"></small></span><svg class="wka" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-        <div class="wkb"><div><div class="work">
-          <div class="w"><div class="ic">🏢</div><div><b data-ar="أنظمة إدارة للبيزنس" data-en="Business management systems"></b><span data-ar="زي «دلّال» CRM للعقارات، وسيستم للكافيه. شغلك كله في مكان واحد." data-en="Like Dallal, a real-estate CRM, and a café system. All your work in one place."></span></div></div>
-          <div class="w"><div class="ic">📱</div><div><b data-ar="تطبيقات حجز" data-en="Booking apps"></b><span data-ar="لمحلك أو نشاطك. بتتثبّت على موبايل الزبون، ويحجز منها في ثواني." data-en="For your shop or business. Installs on the customer’s phone, booking in seconds."></span></div></div>
-          <div class="w"><div class="ic">💬</div><div><b data-ar="بوتات تليجرام" data-en="Telegram bots"></b><span data-ar="بترد على عملاءك طول اليوم، وبتسجّل طلباتهم، وبتبلّغك أول بأول." data-en="Reply to your customers all day, log their requests and alert you instantly."></span></div></div>
-          <div class="w"><div class="ic">🪪</div><div><b data-ar="صفحات تعريف ذكية + NFC" data-en="Smart profile pages + NFC"></b><span data-ar="صفحة باسمك زي دي، بتفتح بلمسة كارت أو تاج NFC." data-en="A page with your name like this one, opened with a tap of an NFC card or tag."></span></div></div>
-        </div></div></div></div>
-    </div>
-  </section>
-
-  <!-- جديد: ٤ مشاريع شغالة -->
-  <section class="rv"><div class="st" data-ar="أنظمة شغالة دلوقتي" data-en="Systems running now"></div>
+  <!-- 🔒 (2026-12-12 طلب كريم) المشاريع: لوجو + جملة + «شغال حالياً». ممنوع أسماء عملاء هنا -->
+  <section class="rv"><div class="st" data-ar="شغالين حالياً" data-en="Running now"></div>
     <div class="prj">
-      <a class="pc dlOpen" href="#dallal"><div class="pv" style="background:radial-gradient(circle at 50% 40%,#f0b90b44,#0a0d16)"><img src="img/dallal.webp" alt="" width="120" height="120" loading="lazy" style="position:relative;z-index:1"><span class="tg"><i></i><span>AVAILABLE</span></span></div><div class="pt"><b data-ar="دلّال — CRM للعقارات" data-en="Dallal — Real-estate CRM"></b><span data-ar="للسماسرة والمكاتب العقارية: العملاء والمتابعات والفريق في مكان واحد، وبياناتك في درايف بتاعك." data-en="For brokers and real-estate offices: clients, follow-ups and your team in one place, with your data in your own Drive."></span><u data-ar="شوف الفيديو ←" data-en="Watch the video →"></u></div></a>
-      <a class="pc" href="https://nfc341.github.io/ahmedamer"><div class="pv" style="--pg:url(img/g_ahmed.webp)"><span class="tg"><i></i><span data-ar="شغال" data-en="Live"></span></span></div><div class="pt"><b data-ar="تطبيق صالون أحمد عامر" data-en="Ahmed Amer salon app"></b><span data-ar="تطبيق بيتثبّت على موبايل الزبون، ولوحة تحكم لصاحب المحل، وإشعارات بتوصل للزباين." data-en="An app customers install, a dashboard for the owner, and push notifications."></span><u data-ar="افتح التطبيق ←" data-en="Open the app →"></u></div></a>
-      <a class="pc" href="https://t.me/AswanyAssist_bot" data-app="tg://resolve?domain=AswanyAssist_bot"><div class="pv" style="background:radial-gradient(circle at 30% 30%,#1aa79c,#0b2b33)">💬<span class="tg"><i></i><span data-ar="متاح" data-en="Online"></span></span></div><div class="pt"><b data-ar="مساعد تيليجرام للعملاء" data-en="Telegram customer assistant"></b><span data-ar="بيرد على العملاء، ويسجّل طلباتهم، ويبعتلي تنبيه أول ما حد يطلب." data-en="Answers customers, logs requests, and alerts me instantly."></span><u data-ar="جرّبه ←" data-en="Try it →"></u></div></a>
-      <a class="pc" href="#botsec"><div class="pv" style="background:radial-gradient(circle at 70% 30%,#16a34a55,#05140d)"><img src="img/asbot1.webp" alt="" width="96" height="96" loading="lazy" style="position:relative;z-index:1;border-radius:50%;background:#fff"><span class="tg"><i></i><span data-ar="شغال" data-en="Running"></span></span></div><div class="pt"><b data-ar="نظام تداول آلي" data-en="Automated trading system"></b><span data-ar="متحكم فيه بالكامل من تيليجرام: تشغيل، وإيقاف، وتقارير، وسبب كل قرار." data-en="Fully controlled from Telegram: start, stop, reports and the reason behind every decision."></span><u data-ar="شوف إزاي بيشتغل ↓" data-en="See how it works ↓"></u></div></a>
-      <div class="pc"><div class="pv" style="background:radial-gradient(circle at 50% 40%,#7c4dff66,#0d0820)">🎙️<span class="tg"><i class="y"></i><span data-ar="بيتجرّب" data-en="Beta"></span></span></div><div class="pt"><b data-ar="«صديقي»: مساعد صوتي ذكي" data-en="“Sadiqi”: smart voice assistant"></b><span data-ar="على أندرويد، بيتكلم مصري، وبيعرف مين بيتصل ويرد أو يكنسل بأمر صوتي." data-en="On Android, speaks Egyptian Arabic, announces callers and answers or declines by voice."></span><u data-ar="فيديو قريب" data-en="Video soon"></u></div></div>
+      <a class="pc" href="https://naeeman-seven.vercel.app"><div class="pv" style="background:radial-gradient(circle at 50% 40%,#14532d88,#0a0d16)"><span class="nm-naeem lg">نعيماً</span><span class="tg"><i></i><span data-ar="شغال حالياً" data-en="Live now"></span></span></div><div class="pt"><b data-ar="نعيماً" data-en="Naeeman"></b><span data-ar="نظام إدارة صالونات الحلاقة: الفواتير، والحلاقين، وكارت الولاء." data-en="Barbershop management: invoices, barbers and the loyalty card."></span><u data-ar="افتح نعيماً ←" data-en="Open Naeeman →"></u></div></a>
+      <a class="pc dlOpen" href="#dallal"><div class="pv" style="background:radial-gradient(circle at 50% 40%,#f0b90b44,#0a0d16)"><img src="img/dallal.webp" alt="دلّال" width="120" height="120" loading="lazy" style="position:relative;z-index:1"><span class="tg"><i></i><span data-ar="شغال حالياً" data-en="Live now"></span></span></div><div class="pt"><b data-ar="دلّال" data-en="Dallal"></b><span data-ar="CRM للمكاتب العقارية والسماسرة: كل عميل ومتابعته في مكان واحد." data-en="A CRM for real-estate offices and brokers: every client and follow-up in one place."></span><u data-ar="شوف الفيديو ←" data-en="Watch the video →"></u></div></a>
+      <a class="pc" href="https://mawwel.pages.dev"><div class="pv" style="background:radial-gradient(circle at 50% 40%,#0b1f3acc,#0a0d16)"><img src="img/mawwel.webp" alt="Mawwel" width="120" height="120" loading="lazy" style="position:relative;z-index:1"><span class="tg"><i></i><span data-ar="شغال حالياً" data-en="Live now"></span></span></div><div class="pt"><b data-ar="موّل" data-en="Mawwel"></b><span data-ar="إعلانات ممولة على فيسبوك وجوجل للمكاتب العقارية، بتوصّلك بالمشتري الجاد." data-en="Paid Facebook and Google ads for real-estate offices that reach serious buyers."></span><u data-ar="موقع موّل ←" data-en="Mawwel site →"></u></div></a>
+      <a class="pc" href="https://t.me/AswanyAssist_bot" data-app="tg://resolve?domain=AswanyAssist_bot"><div class="pv" style="background:radial-gradient(circle at 30% 30%,#1aa79c,#0b2b33)">💬<span class="tg"><i></i><span data-ar="شغال حالياً" data-en="Live now"></span></span></div><div class="pt"><b data-ar="بوتات الأنشطة" data-en="Business bots"></b><span data-ar="بوت بيرد على زباينك، ويقول الأسعار، ويحجز، طول اليوم." data-en="A bot that answers your customers, shares prices and takes bookings, all day."></span><u data-ar="جرّب مساعدي ←" data-en="Try my assistant →"></u></div></a>
+      <div class="pc"><div class="pv" style="background:radial-gradient(circle at 50% 40%,#00d1c133,#0a0d16)">🪪<span class="tg"><i></i><span data-ar="شغال حالياً" data-en="Live now"></span></span></div><div class="pt"><b data-ar="الصفحات الذكية" data-en="Smart pages"></b><span data-ar="صفحة باسمك زي دي، بتفتح بلمسة كارت NFC." data-en="A page with your name like this one, opened with a tap of an NFC card."></span><u data-ar="انت جواها دلوقتي" data-en="You're on one now"></u></div></div>
+      <div class="pc"><div class="pv" style="background:radial-gradient(circle at 70% 30%,#16a34a55,#05140d)"><img src="img/asbot1.webp" alt="" width="96" height="96" loading="lazy" style="position:relative;z-index:1;border-radius:50%;background:#fff"><span class="tg"><i></i><span>RUNNING (PRIVATE)</span></span></div><div class="pt"><b>AsBot</b><span data-ar="نظام تداول آلي، متحكم فيه من تيليجرام." data-en="An automated trading system, controlled from Telegram."></span><u>(PRIVATE)</u></div></div>
+      <div class="pc"><div class="pv" style="background:radial-gradient(circle at 50% 40%,#7c4dff66,#0d0820)">🎙️<span class="tg"><i class="y"></i><span data-ar="لسه شغالين عليه" data-en="In the works"></span></span></div><div class="pt"><b data-ar="صديقي" data-en="Sadiqi"></b><span data-ar="مساعد صوتي على أندرويد بيتكلم مصري." data-en="An Android voice assistant that speaks Egyptian Arabic."></span><u data-ar="لسه شغالين عليه" data-en="Still in the works"></u></div></div>
     </div>
   </section>
 
@@ -570,71 +558,12 @@ html[data-keys="3"] #swipe{bottom:calc(100px + env(safe-area-inset-bottom))}
   <!-- 9. من شغلي -->
   <section class="rv" id="mediaSec" hidden><div class="st" data-ar="من شغلي" data-en="From my work"></div><div class="media" id="media"></div></section>
 
-  <!-- 10. AsBot -->
-  <section class="rv"><div class="st" data-ar="البوت شغال دلوقتي" data-en="The bot is live"></div>
-    <div class="bot" id="botsec">
-      <div class="bt"><img src="img/asbot1.webp" alt="AsBot" width="52" height="52" loading="lazy"><div><b>AsBot</b><span class="live"><i></i><span data-ar="نظام تداول آلي" data-en="Automated trading system"></span></span></div></div>
-      <p data-ar="عشر استراتيجيات، كل واحدة شغالة في خانة لوحدها. البوت بيحلل السوق، وبيبعت سبب كل قرار قبل ما يدخل، وبيدير الصفقة لوحده بقواعد ثابتة من غير عواطف." data-en="Ten strategies, each running in its own slot. The bot analyzes the market, sends the reason behind every decision before entering, and manages each trade on fixed rules, with no emotions."></p>
-      <div class="stats"><div class="stat"><b data-count="10">0</b><span data-ar="استراتيجيات" data-en="Strategies"></span></div><div class="stat"><b data-count="2">0</b><span data-ar="أسواق" data-en="Markets"></span></div><div class="stat"><b>2%</b><span data-ar="مخاطرة الصفقة" data-en="Risk per trade"></span></div></div>
-      <div class="strats"><span class="e">⚡ Edge</span><span>Breakout</span><span>Trend Pullback</span><span>Fast Scalp</span><span>Crossover</span><span>Sideways</span><span>Pressure Breakout</span><span>Divergence</span><span>Trend Rider</span><span>Range</span><span>🟡 Gold</span><span>₿ Bitcoin</span></div>
-      <div class="steps">
-        <div class="step"><b>1</b><div><strong data-ar="بيحلل" data-en="Analyzes"></strong><span data-ar="كل استراتيجية بتراقب السوق في أوقاتها، وكل واحدة ليها صفقتها وخانتها المنفصلة." data-en="Each strategy watches the market in its own hours, with its own separate slot and trade."></span></div></div>
-        <div class="step"><b>2</b><div><strong data-ar="بيقرر وبيشرح" data-en="Decides and explains"></strong><span data-ar="مع كل صفقة بيبعت السبب ونوع السوق وحجم المخاطرة بالظبط." data-en="Every trade comes with the reason, the market mode and the exact risk."></span></div></div>
-        <div class="step"><b>3</b><div><strong data-ar="بيحمي رأس المال" data-en="Protects capital"></strong><span data-ar="وقف الخسارة بيتحط على المنصة مع أمر الدخول، فلو البوت وقف لأي سبب المنصة بتقفل الصفقة. وفيه حد أقصى للخسارة في اليوم." data-en="The stop loss is placed on the platform with the entry order, so the platform closes the trade even if the bot stops. Plus a maximum daily loss limit."></span></div></div>
-        <div class="step"><b>4</b><div><strong data-ar="بيدير الصفقة" data-en="Manages the trade"></strong><span data-ar="بيأمّن الصفقة على التعادل، وبعدين بيقفل جزء من الربح، وبيتابع السعر بوقف متحرك عمره ما بيرجع لورا." data-en="Moves to break-even, then locks profit, then follows price with a trailing stop that never moves back."></span></div></div>
-      </div>
-      <div class="feed"><div id="feed"></div></div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px"><a class="big tg" href="https://t.me/aswanyteam1" data-app="tg://resolve?domain=aswanyteam1" style="font-size:14px" data-ar="تابع القناة" data-en="Join the channel"></a><a class="big" href="https://wa.me/201070804071" data-app="whatsapp://send?phone=201070804071" style="font-size:14px" data-ar="عايز بوت زيه؟" data-en="Want one like it?"></a></div>
-      <p class="disc" data-ar="المحتوى ده لعرض طريقة عمل النظام فقط، ومش نصيحة مالية. التداول فيه مخاطرة، والنتائج السابقة مش ضمان للمستقبل." data-en="This content only shows how the system works and is not financial advice. Trading involves risk, and past results do not guarantee future results."></p>
-    </div>
-  </section>
-
-  <!-- 12. الأنظمة اللي نقدر نبنيها + رشّحني -->
-  <section class="rv"><div class="st" data-ar="أقدر أبنيلك إيه بالكود" data-en="What I can build with code"></div>
-    <div class="caps">
-      <div class="cap"><i>🏪</i><b data-ar="تطبيق لمحلك" data-en="An app for your shop"></b><span data-ar="لوحة تحكم بتغيّر منها الأسعار والعروض، وإشعارات بتوصل لكل زباينك." data-en="A dashboard to change prices and offers, plus notifications to all your customers."></span></div>
-      <div class="cap"><i>🤖</i><b data-ar="بوت لشركتك" data-en="A bot for your company"></b><span data-ar="بيرد على العملاء ٢٤ ساعة، ويسجّل الطلبات والحجوزات، ويبلّغك فورًا." data-en="Answers customers 24/7, logs orders and bookings, and alerts you instantly."></span></div>
-      <div class="cap"><i>⚙️</i><b data-ar="أتمتة شغلك اليومي" data-en="Automate daily work"></b><span data-ar="تقارير وجداول ورسائل بتتعمل وتتبعت لوحدها بدل ما تضيّع وقتك فيها." data-en="Reports, sheets and messages generated and sent automatically."></span></div>
-      <div class="cap"><i>📊</i><b data-ar="لوحة متابعة لفريقك" data-en="A dashboard for your team"></b><span data-ar="كل موظف ليه صفحته، وانت شايف العملاء والمبيعات في مكان واحد." data-en="Every employee gets a page, and you see leads and sales in one place."></span></div>
-      <div class="cap"><i>📈</i><b data-ar="نظام تداول آلي" data-en="Automated trading system"></b><span data-ar="استراتيجيتك تتحول لنظام بيشتغل لوحده بقواعد ثابتة، وتتحكم فيه من تيليجرام." data-en="Your strategy as a rule-based system you control from Telegram."></span></div>
-      <div class="cap"><i>🎙️</i><b data-ar="مساعد صوتي" data-en="Voice assistant"></b><span data-ar="مساعد بيتكلم مصري وبينفّذ أوامرك على الموبايل." data-en="An assistant that speaks Egyptian Arabic and runs your commands."></span></div>
-    </div>
-    <a class="big" style="margin-top:12px" href="https://wa.me/201070804071?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%83%D8%B1%D9%8A%D9%85%20%F0%9F%91%8B%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%AD%D8%AF%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%3A%20" data-ar="تعرف حد محتاج نظام زي ده؟ رشّحه 🤝" data-en="Know someone who needs one? Refer them 🤝"></a>
-  </section>
-
-  <!-- 13 + 11. عايز صفحة زي دي + جرّب صفحتك -->
-  <section class="rv"><div class="order">
-    <h3 data-ar="عايز صفحة زي دي؟ 🔥" data-en="Want a page like this? 🔥"></h3>
-    <p data-ar="صفحة باسمك وتاج NFC، قرّبه من أي موبايل وصفحتك تفتح على طول." data-en="A page with your name and an NFC tag: tap any phone and your page opens instantly."></p>
-    <a class="big" href="https://wa.me/201070804071?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%83%D8%B1%D9%8A%D9%85%20%F0%9F%91%8B%20%D8%B4%D9%81%D8%AA%20%D8%B5%D9%81%D8%AD%D8%AA%D9%83%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%B2%D9%8A%D9%87%D8%A7" data-ar="اطلب صفحتك" data-en="Order yours"></a>
-    <a class="big tg" href="https://t.me/AswanyAssist_bot?start=idea" data-app="tg://resolve?domain=AswanyAssist_bot&amp;start=idea" data-ar="🤖 أو اطلب من البوت" data-en="🤖 Or order via the bot"></a>
-    <button class="tryopen" type="button" id="tryOpen"><span data-ar="✨ جرّب صفحتك في ١٠ ثواني" data-en="✨ Try your page in 10 seconds"></span><i>⌄</i></button>
-    <div class="trybox" id="tryBox"><div><div class="try" style="text-align:start">
-      <div><label for="tName" data-ar="اسمك" data-en="Your name"></label><input id="tName" maxlength="28" autocomplete="name"></div>
-      <div><label for="tJob" data-ar="شغلك" data-en="Your job"></label><input id="tJob" maxlength="34"></div>
-      <div><label data-ar="لونك" data-en="Your color"></label><div class="sw" id="sw"></div></div>
-      <label class="pick" for="tPic"><img id="tPicI" alt="" hidden><span data-ar="📷 حط صورتك (بتفضل على موبايلك)" data-en="📷 Add your photo (stays on your phone)"></span></label><input id="tPic" type="file" accept="image/*" hidden>
-      <div class="mock"><div class="scr" id="scr"></div></div>
-      <p class="note" data-ar="دي لمحة سريعة بس. صفحتك الحقيقية بتتعمل بإيدي، بصورتك ولمسات وتفاصيل على مقاسك." data-en="This is just a quick glimpse. Your real page is handmade, with your photo and touches made just for you."></p>
-      <a class="big" id="tGo" href="#" data-ar="عايز صفحتي بجد 🔥" data-en="I want my page for real 🔥"></a>
-    </div></div></div>
-  </div></section>
-
   <!-- 14. اسألني -->
   <section class="rv" id="askSec"><div class="st" data-ar="اكتب فكرتك" data-en="Tell me your idea"></div>
     <div class="glass">
       <div class="cht" id="chat"></div>
       <div class="chps" id="chips"></div>
       <form class="ask" id="askF"><textarea id="askQ" rows="1" maxlength="600"></textarea><button type="submit" aria-label="send"><svg viewBox="0 0 24 24"><path d="M3 20.5 21 12 3 3.5v6.6L15 12 3 13.9z"/></svg></button></form>
-    </div>
-  </section>
-
-  <!-- 15. الدفع -->
-  <section class="rv"><div class="st" data-ar="الدفع" data-en="Payment"></div>
-    <div class="pay">
-      <div style="display:flex;gap:8px;align-items:center"><button class="pr" type="button" id="cpIp" style="flex:1"><span class="pi ip">IP</span><span><b>InstaPay</b><small>karemaswany@instapay</small></span><span class="cpi" data-ar="نسخ" data-en="Copy"></span></button><button class="qri" type="button" id="qrIp" aria-label="QR"><svg viewBox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm11-2h2v2h-2zm-3 0h2v2h-2zm0 3h2v2h-2zm3 2h2v3h-2zm3-5h2v4h-2zm-3 7h5v1h-5z"/></svg></button></div>
-      <div class="ipqr" id="ipQr"><img alt="InstaPay QR" data-src="img/instapay.png" width="170" height="170"></div>
-      <button class="pr" type="button" id="cpVf"><span class="pi vf">VF</span><span><b data-ar="فودافون كاش" data-en="Vodafone Cash"></b><small>01070804071</small></span><span class="cpi" data-ar="نسخ" data-en="Copy"></span></button>
     </div>
   </section>
 
@@ -748,7 +677,7 @@ html[data-keys="3"] #swipe{bottom:calc(100px + env(safe-area-inset-bottom))}
 
 <script>
 var LAB=false;
-var BUILD='202612050520'; /* بيتغيّر مع كل رفع، والصفحة المفتوحة بتعرف إن فيه نسخة جديدة */ /* لوحة المعاينة: تتقفل قبل الرفع */
+var BUILD='202612121000'; /* بيتغيّر مع كل رفع، والصفحة المفتوحة بتعرف إن فيه نسخة جديدة */ /* لوحة المعاينة: تتقفل قبل الرفع */
 var L='ar';
 var KM={wa:'201070804071',api:'https://script.google.com/macros/s/AKfycbw9Vvkt-F3L26bCXiLAbSN2984ierqxCQNHcdG8vHZdAjcNYV335GxcDNjMo1_q0QCmHg/exec',media:[],
  status:{mode:'auto',from:10,to:24,on:['متاح للرد دلوقتي','Available to reply now'],off:['هرد عليك من الساعة ١٠ الصبح',"I'll reply from 10 AM"]},
@@ -831,7 +760,7 @@ function gFix(g){if(!g)return g;var im=String(g.img||'');if(/^https:\/\//.test(i
 function gallery(){
  (KM.gallery||[]).forEach(gFix);
  $('gal').innerHTML=(KM.gallery||[]).map(function(g){return '<a class="fp" href="'+esc(g.u)+'"><div class="ph"><img src="'+esc(g.img)+'" alt="" loading="lazy" decoding="async" draggable="false" onerror="this.style.visibility=\'hidden\'"></div><b>'+esc(A(g.n))+'</b><span>'+esc(A(g.k))+'</span></a>'}).join('');
- $('galSec').hidden=!(KM.gallery||[]).length;flow();
+ $('galSec').hidden=true; /* 🔒 (2026-12-12) المعرض فيه أسماء عملاء — مابيظهرش */flow();
 }
 function flow(){var box=$('gal'),r=box.getBoundingClientRect(),c=r.left+r.width/2;box.querySelectorAll('.fp').forEach(function(f){var b=f.getBoundingClientRect(),d=(b.left+b.width/2-c)/r.width;f.style.setProperty('--fy',(-d*55).toFixed(1)+'deg');f.style.setProperty('--fs',(1-Math.min(.22,Math.abs(d)*.35)).toFixed(3));f.style.setProperty('--fo',(1-Math.min(.55,Math.abs(d)*.8)).toFixed(2))})}
 $('gal').addEventListener('scroll',function(){requestAnimationFrame(flow)},{passive:true});window.addEventListener('resize',flow);
@@ -846,8 +775,8 @@ $('lbx').onclick=function(){$('lbx').classList.remove('on')};
 
 /* ---------- جرّب صفحتك ---------- */
 var color=KM.colors[0],photo='';
-$('tryOpen').onclick=function(){var on=$('tryBox').classList.toggle('on');this.classList.toggle('on',on);buzz(8)};
-function tryPage(){
+/* 🔒 (2026-12-12) «جرّب صفحتك» اتشال — tryPage بقت فاضية عشان render مايقعش */
+function tryPage(){if(!$('tName'))return;
  var n=$('tName').value.trim(),j=$('tJob').value.trim();
  $('tName').placeholder=L=='ar'?'مثلاً: أحمد سامي':'e.g. Ahmed Samy';$('tJob').placeholder=L=='ar'?'مثلاً: مستشار عقاري':'e.g. Real estate advisor';
  $('scr').innerHTML='<div class="cv" style="'+(photo?'background-image:url('+photo+')':'background:linear-gradient(135deg,'+color+','+color+'55)')+'"></div><div class="av" style="border-color:'+color+';'+(photo?'background-image:url('+photo+')':'')+'">'+(photo?'':esc(n?n.charAt(0).toUpperCase():'?'))+'</div><div class="n">'+esc(n||(L=='ar'?'اسمك هنا':'Your name'))+'<svg viewBox="0 0 24 24"><path fill="#1d9bf0" d="M12 1.5l2.6 1.9 3.2-.1 1 3 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3 3.2.1z"/></svg></div><div class="j" style="color:'+color+'">'+esc(j||(L=='ar'?'شغلك هنا':'Your job'))+'</div><div class="a"><span></span><span></span><span></span></div><div class="b" style="background:'+color+';border-color:'+color+'"><i></i>'+(L=='ar'?'احفظ جهة الاتصال':'Save contact')+'</div><div class="b"><i style="background:#1fa855"></i>'+(L=='ar'?'واتساب':'WhatsApp')+'</div><div class="b"><i style="background:#229ed9"></i>'+(L=='ar'?'تليجرام':'Telegram')+'</div>';
@@ -856,22 +785,19 @@ function tryPage(){
  $('sw').innerHTML=KM.colors.map(function(c){return '<button type="button" aria-label="'+c+'" style="background:'+c+'" class="'+(c==color?'on':'')+'" data-c="'+c+'"></button>'}).join('');
  $('sw').querySelectorAll('button').forEach(function(b){b.onclick=function(){color=b.getAttribute('data-c');buzz(6);tryPage()}});
 }
-['tName','tJob'].forEach(function(i){$(i).addEventListener('input',tryPage)});
-$('tPic').onchange=function(){var f=this.files[0];if(!f)return;var im=new Image();im.onload=function(){var k=Math.min(1,400/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);photo=c.toDataURL('image/jpeg',.85);$('tPicI').src=photo;$('tPicI').hidden=false;URL.revokeObjectURL(im.src);tryPage()};im.src=URL.createObjectURL(f)};
+if($('tName'))['tName','tJob'].forEach(function(i){$(i).addEventListener('input',tryPage)});
+if($('tPic'))$('tPic').onchange=function(){var f=this.files[0];if(!f)return;var im=new Image();im.onload=function(){var k=Math.min(1,400/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);photo=c.toDataURL('image/jpeg',.85);$('tPicI').src=photo;$('tPicI').hidden=false;URL.revokeObjectURL(im.src);tryPage()};im.src=URL.createObjectURL(f)};
 
 /* ---------- اكتب فكرتك: مساعد بيفهم كلام الزبون ---------- */
 var norm=function(s){return String(s).toLowerCase().replace(/[ً-ْـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')};
 var WA='https://wa.me/201070804071?text=',TG='https://t.me/AswanyAssist_bot?start=idea';
 var KINDS=[
  {k:'shop',w:['محل','صالون','مطعم','كافيه','كافي','عياده','صيدليه','جيم','متجر','ستور','براند','زباين','زبون','مخبز','كوافير','حلاق','شوب','فرع','منيو','اوردر','توصيل','restaurant','shop','store','cafe','clinic','salon','gym'],
-  ar:{t:'فكرتك تنفع تبقى <b>تطبيق لمحلك</b> 🏪',p:['تطبيق بيتثبّت على موبايل الزبون، باسم محلك وشعاره','لوحة تحكم ليك تغيّر منها الأسعار والعروض في ثانية','إشعار بيوصل لكل زباينك أول ما تنزّل عرض','إحصائيات: مين زار، ومين ضغط، ومنين جه'],x:'زي تطبيق <a href="https://nfc341.github.io/ahmedamer">صالون أحمد عامر</a> اللي شغال دلوقتي.'},
-  en:{t:'Your idea fits <b>a shop app</b> 🏪',p:['An installable app with your name and logo','A dashboard to change prices and offers instantly','Push notifications to all customers for every offer','Stats: visits, taps and where people came from'],x:'Like the live <a href="https://nfc341.github.io/ahmedamer">Ahmed Amer salon app</a>.'}},
+  ar:{t:'فكرتك تنفع تبقى <b>تطبيق لمحلك</b> 🏪',p:['تطبيق بيتثبّت على موبايل الزبون، باسم محلك وشعاره','لوحة تحكم ليك تغيّر منها الأسعار والعروض في ثانية','إشعار بيوصل لكل زباينك أول ما تنزّل عرض','إحصائيات: مين زار، ومين ضغط، ومنين جه'],x:'زي <a href="https://naeeman-seven.vercel.app">نعيماً</a> اللي شغال حالياً.'},
+  en:{t:'Your idea fits <b>a shop app</b> 🏪',p:['An installable app with your name and logo','A dashboard to change prices and offers instantly','Push notifications to all customers for every offer','Stats: visits, taps and where people came from'],x:'Like <a href="https://naeeman-seven.vercel.app">Naeeman</a>, live now.'}},
  {k:'bot',w:['بوت','تيليجرام','تليجرام','تلجرام','واتساب','يرد','رد','ردود','حجز','حجوزات','مواعيد','طلبات','عملاء','خدمه عملاء','استفسار','bot','telegram','whatsapp','booking'],
   ar:{t:'فكرتك تنفع تبقى <b>بوت شغال ٢٤ ساعة</b> 🤖',p:['بيرد على عملائك بنفس أسلوبك، حتى وانت نايم','بيسجّل الطلب أو الحجز ويحفظه في جدول','بيبعتلك تنبيه فوري بكل طلب جديد','وتقدر تتحكم فيه وتشوف تقاريره من موبايلك'],x:'جرّب المساعد بتاعي بنفسك: <a href="'+TG+'">@AswanyAssist_bot</a>'},
   en:{t:'Your idea fits <b>a 24/7 bot</b> 🤖',p:['Replies to customers in your style, even while you sleep','Logs every order or booking into a sheet','Alerts you instantly on every new request','Control it and see reports from your phone'],x:'Try my own assistant: <a href="'+TG+'">@AswanyAssist_bot</a>'}},
- {k:'trade',w:['تداول','استراتيجيه','استراتيجي','فوركس','ذهب','دهب','بيتكوين','كريبتو','عملات','مؤشر','ميتاتريدر','اسهم','بورصه','صفقات','trading','forex','gold','bitcoin','crypto','mt5','indicator'],
-  ar:{t:'فكرتك تنفع تبقى <b>نظام تداول آلي</b> 📈',p:['نكتب قواعد استراتيجيتك بالظبط: دخول وخروج ومخاطرة','نختبرها على بيانات تاريخية قبل أي فلوس حقيقية','النظام يشتغل لوحده ويبعتلك سبب كل قرار','تتحكم فيه من تيليجرام: تشغيل، وإيقاف، وتقارير'],x:'مش وعد بأرباح، النظام بينفّذ قواعدك بانضباط بس. التداول فيه مخاطرة.'},
-  en:{t:'Your idea fits <b>an automated trading system</b> 📈',p:['We define your exact rules: entries, exits and risk','We backtest on historical data before any real money','It runs on its own and explains every decision','Control it from Telegram: start, stop, reports'],x:'No profit promises: the system just executes your rules with discipline. Trading involves risk.'}},
  {k:'auto',w:['اكسيل','شيت','شيتات','جدول','تقارير','تقرير','اتمته','اوتوماتيك','يدوي','فواتير','فاتوره','مخزن','مخزون','حسابات','موظفين','موظف','مبيعات','فريق','ليدز','excel','sheet','report','automation','invoice','crm','leads'],
   ar:{t:'فكرتك تنفع تبقى <b>أتمتة لشغلك</b> ⚙️',p:['الحاجات اللي بتتعمل بإيد كل يوم تتعمل لوحدها','تقارير بتوصلك جاهزة على موبايلك في ميعادها','لوحة متابعة لفريقك: كل واحد ليه صفحته','وكل ده من غير ما تغيّر الأدوات اللي متعود عليها'],x:'بنبدأ بأكتر حاجة بتاخد وقتك، ونخلّيها تتعمل لوحدها.'},
   en:{t:'Your idea fits <b>work automation</b> ⚙️',p:['Daily manual tasks run on their own','Ready reports delivered to your phone on schedule','A team dashboard with a page per employee','Without changing the tools you already use'],x:'We start with the task that eats most of your time.'}},
@@ -879,14 +805,14 @@ var KINDS=[
   ar:{t:'فكرتك قريبة من <b>«صديقي»</b> 🎙️',p:['مساعد بيسمعك وبيرد بصوت مصري','بيعرف مين بيتصل، ويرد أو يكنسل بأمر منك','بينفّذ أوامرك على الموبايل من غير ما تلمسه'],x:'ده مشروع شغال عليه دلوقتي، وفيديو التجربة قريب.'},
   en:{t:'Your idea is close to <b>“Sadiqi”</b> 🎙️',p:['An assistant that listens and replies in Egyptian Arabic','Announces callers and answers or declines on command','Runs commands on your phone hands-free'],x:'I am building it now; a demo video is coming.'}},
  {k:'page',w:['صفحه','تاج','nfc','كارت','بروفايل','لينك','page','tag','card','profile'],
-  ar:{t:'عايز <b>صفحة باسمك وتاج</b> ✨',p:['صفحة بصورتك وأرقامك وكل لينكاتك','تاج NFC: يلمس أي موبايل وصفحتك تفتح','ولو حابب نكبّرها لتطبيق بلوحة تحكم وإشعارات'],x:'جرّب شكلها من زرار «جرّب صفحتك» فوق.'},
-  en:{t:'You want <b>a page and a tag</b> ✨',p:['A page with your photo, numbers and links','An NFC tag: tap any phone and it opens','Can grow into an app with a dashboard and notifications'],x:'Preview it with “Try your page” above.'}}
+  ar:{t:'عايز <b>صفحة باسمك وتاج</b> ✨',p:['صفحة بصورتك وأرقامك وكل لينكاتك','تاج NFC: يلمس أي موبايل وصفحتك تفتح','ولو حابب نكبّرها لتطبيق بلوحة تحكم وإشعارات'],x:'الصفحة دي نفسها مثال.'},
+  en:{t:'You want <b>a page and a tag</b> ✨',p:['A page with your photo, numbers and links','An NFC tag: tap any phone and it opens','Can grow into an app with a dashboard and notifications'],x:'This page itself is an example.'}}
 ];
 var QUICK={
  price:{w:['سعر','اسعار','كام','بكام','تكلفه','تكلف','ميزانيه','فلوس','price','cost','how much','budget'],ar:'السعر بيتحدد حسب حجم الفكرة. اكتبلي فكرتك هنا بكلامك، وأنا أرد عليك بالتكلفة والمدة بالظبط.',en:'Pricing depends on the size of the idea. Describe it here and I will reply with exact cost and timeline.'},
- pay:{w:['ادفع','الدفع','انستاباي','انستا باي','فودافون','كاش','pay','instapay'],ar:'الدفع بإنستاباي أو فودافون كاش، والتفاصيل في قسم الدفع تحت. <a href="#payS">انزل للدفع</a>',en:'Payment via InstaPay or Vodafone Cash, details in the Payment section. <a href="#payS">Go to payment</a>'},
+ pay:{w:['ادفع','الدفع','انستاباي','انستا باي','فودافون','كاش','pay','instapay'],ar:'تفاصيل الدفع بتتقال مع كريم بعد ما نتفق على الفكرة.',en:'Payment details are shared with Kareem once we agree on the idea.'},
  hi:{w:['اهلا','السلام','سلام','هاي','ازيك','مرحبا','hi','hello','hey'],ar:'أهلاً بيك 👋 اكتبلي فكرتك أو مشكلة في شغلك، حتى لو مش عارف تشرحها كويس، وأنا أقولك نقدر نعمل منها إيه.',en:'Hi 👋 tell me your idea or a problem in your work, even roughly, and I will show you what we can build.'},
- who:{w:['انت مين','مين انت','بتعمل ايه','شغلك ايه','who are you','what do you do'],ar:'أنا مساعد كريم. كريم بيبني أنظمة ذكية للبيزنس: تطبيقات محلات، وبوتات للشركات، وأتمتة، وأنظمة تداول آلية.',en:'I am Kareem\'s assistant. Kareem builds smart business systems: shop apps, company bots, automation and trading systems.'}
+ who:{w:['انت مين','مين انت','بتعمل ايه','شغلك ايه','who are you','what do you do'],ar:'أنا مساعد كريم. أي فكرة محتاجة برمجة وسيستم، بنحوّلها لنظام شغال: زي نعيماً ودلّال وموّل.',en:'I am Kareem\'s assistant. Any idea that needs software and a system, we turn into one that works: like Naeeman, Dallal and Mawwel.'}
 };
 function score(q,w){var s=0;w.forEach(function(x){if(q.indexOf(norm(x))>-1)s+=x.length>3?2:1});return s}
 function think(raw){
@@ -914,7 +840,7 @@ function ask(text){
  },700);
 }
 function resetChat(){$('chat').innerHTML='';say(L=='ar'?'أهلاً بيك 👋 اكتبلي فكرتك أو مشكلة في شغلك بكلامك العادي، وأنا أوريك نقدر نعمل منها نظام إزاي.':'Hi 👋 describe your idea or a problem in your work in plain words, and I will show you the system we can build.','ai');
- $('chips').innerHTML='';(L=='ar'?['عندي محل وعايز تطبيق','عايز بوت يرد على العملاء','عندي استراتيجية تداول','شغلي كله إكسيل ويدوي']:['I own a shop and want an app','I want a bot for customers','I have a trading strategy','My work is all manual Excel']).forEach(function(p){var b=document.createElement('button');b.type='button';b.textContent=p;b.onclick=function(){ask(p)};$('chips').appendChild(b)})}
+ $('chips').innerHTML='';(L=='ar'?['عندي محل وعايز تطبيق','عايز بوت يرد على العملاء','عندي مكتب عقارات','شغلي كله إكسيل ويدوي']:['I own a shop and want an app','I want a bot for customers','I run a real-estate office','My work is all manual Excel']).forEach(function(p){var b=document.createElement('button');b.type='button';b.textContent=p;b.onclick=function(){ask(p)};$('chips').appendChild(b)})}
 $('askF').onsubmit=function(e){e.preventDefault();var v=$('askQ').value;$('askQ').value='';$('askQ').style.height='';ask(v)};
 $('askQ').addEventListener('input',function(){this.style.height='auto';this.style.height=Math.min(120,this.scrollHeight)+'px'});
 $('askQ').addEventListener('keydown',function(e){if(e.key=='Enter'&&!e.shiftKey&&!/Android|iPhone/i.test(navigator.userAgent)){e.preventDefault();$('askF').requestSubmit()}});
@@ -997,11 +923,8 @@ function fx(){var c=$('fx'),x=c.getContext('2d'),W,H,P=[],touch=null,dpr=Math.mi
 
 /* ---------- زراير ولمسات ---------- */
 document.querySelectorAll('.key,.big,.row,.fab,.pr').forEach(function(b){b.addEventListener('pointerdown',function(){buzz(10)})});
-$('saveBtn').onclick=function(){var v=['BEGIN:VCARD','VERSION:3.0','N:Elaswany;Kareem;Mostafa;;','FN:Kareem Mostafa Elaswany','TITLE:Smart Business Systems & Automated Trading Developer','TEL;TYPE=CELL:+201070804071','URL:https://bot504.github.io','NOTE:InstaPay: karemaswany@instapay | Vodafone Cash: 01070804071','END:VCARD'].join('\r\n');var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([v],{type:'text/vcard'}));a.download='Kareem-Elaswany.vcf';document.body.appendChild(a);a.click();setTimeout(function(){a.remove()},1000)};
-$('cpIp').onclick=function(){cp('karemaswany@instapay',L=='ar'?'تم نسخ عنوان الدفع':'Payment address copied')};
-$('cpVf').onclick=function(){cp('01070804071',L=='ar'?'تم نسخ رقم المحفظة':'Wallet number copied')};
-$('qrIp').onclick=function(){var b=$('ipQr'),i=b.querySelector('img');if(!i.src)i.src=i.dataset.src;b.classList.toggle('on');buzz(8)};
-document.querySelector('#cpIp').closest('section').id='payS';
+$('saveBtn').onclick=function(){var v=['BEGIN:VCARD','VERSION:3.0','N:Elaswany;Kareem;Mostafa;;','FN:Kareem Mostafa Elaswany','TITLE:Smart Business Systems','TEL;TYPE=CELL:+201070804071','URL:https://bot504.github.io','END:VCARD'].join('\r\n');var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([v],{type:'text/vcard'}));a.download='Kareem-Elaswany.vcf';document.body.appendChild(a);a.click();setTimeout(function(){a.remove()},1000)};
+/* 🔒 (2026-12-12) قسم الدفع اتشال من الصفحة */
 $('langBtn').onclick=function(){L=L=='ar'?'en':'ar';store.set('kl',L);apply();heroStart()};
 $('shareBtn').onclick=function(){var u='https://bot504.github.io';if(navigator.share)navigator.share({title:'Kareem Elaswany',url:u}).catch(function(){});else cp(u,L=='ar'?'تم نسخ لينك الصفحة':'Page link copied')};
 $('adminBtn').onclick=function(){location.hash='#admin'};
@@ -1012,7 +935,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 document.querySelectorAll('.rv').forEach(function(s){io.observe(s)});
 var msgs=['<div class="h">💎 Edge | 🟡 Gold | ⬇️ SELL</div><div class="g">🟢 NEW TRADE</div><div class="m">Entry 3838.33 · Stop 3847.23 · Size 0.01</div><div class="m">🧠 Why? reason + market mode + exact risk</div>','<div class="h">🚀 Breakout | 🟡 Gold | ⬇️ SELL</div><div class="y">🔒 STOP MOVED (BREAK_EVEN)</div><div class="m">Progress 1.09R · locked +0.05R</div>','<div class="h">💎 Edge | 🟡 Gold | ⬇️ SELL</div><div class="g">✅ WIN +2.93R</div><div class="m">🟢 Trailing stop · profit locked</div>'],mi=0,going=false;
 function next(){var f=$('feed');if(mi>=msgs.length){setTimeout(function(){f.innerHTML='';mi=0;next()},3500);return}var d=document.createElement('div');d.className='tm';d.innerHTML=msgs[mi++];f.appendChild(d);requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('show')})});setTimeout(next,1900)}
-var bo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!going){going=true;next();document.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count,n=0,t=setInterval(function(){el.textContent=++n;if(n>=to)clearInterval(t)},180)});bo.disconnect()}})},{threshold:.25});bo.observe($('botsec'));
+var bo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!going){going=true;next();document.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count,n=0,t=setInterval(function(){el.textContent=++n;if(n>=to)clearInterval(t)},180)});bo.disconnect()}})},{threshold:.25});if($('botsec'))bo.observe($('botsec')); /* 🔒 قسم AsBot اتشال */
 
 /* زرار الواتساب العايم يظهر بعد ما الزراير الأساسية تختفي من الشاشة */
 new IntersectionObserver(function(es){document.querySelector('.fab').classList.toggle('on',!es[0].isIntersecting&&es[0].boundingClientRect.top<0)}).observe(document.querySelector('.keys'));
@@ -1023,7 +946,7 @@ addEventListener('scroll',function(){if(scrollY>120){swOff=true;clearTimeout(swT
 /* ---------- شاشة الفتح ---------- */
 function intro(force){var sp=$('sp');if(!sp)return;var seen=false;try{seen=sessionStorage.getItem('km_rl');sessionStorage.removeItem('km_rl')}catch(e){} /* بتظهر مع كل فتحة، إلا لو الصفحة لسه عاملة تحديث لوحدها */
  var tagUp=function(){if(fromTag&&KM.tag.show)setTimeout(function(){$('tagHi').classList.add('on')},600)};
- if((seen&&!force)||reduce){sp.classList.add('out');swipeArm(2500);ntReady=true;setTimeout(notice,800);tagUp();return}
+ if(!force||reduce){ /* 🔒 (2026-12-12 طلب كريم) الافتتاح اتقفل — الصفحة بتفتح على طول */ sp.classList.add('out');sp.style.display='none';swipeArm(2500);ntReady=true;setTimeout(notice,800);tagUp();return}
  if(force){var c=sp.cloneNode(true);sp.replaceWith(c);sp=c;c.querySelectorAll('[data-ar]').forEach(function(e){e.textContent=e.getAttribute('data-'+L)})}
  var nm='KAREEM MOSTAFA',k=0,T=sp.querySelector('#spT'),V=sp.querySelector('#spV'),S=sp.querySelector('#spSkip'),tm=[],done=false;
  T.textContent='';
