@@ -25,6 +25,8 @@
 *{box-sizing:border-box;margin:0;padding:0;min-width:0;-webkit-tap-highlight-color:transparent}
 :root{--card:rgba(16,24,40,.72);--teal:#00d1c1;--gold:#f0b90b;--bg:#05070d;--glass:rgba(16,24,40,.55);--line:rgba(255,255,255,.1);--muted:#93a4bd;--ink:#eaf1fb}
 html{scroll-behavior:smooth}
+/* 🔒 شد الصفحة لتحت مابيعملش تحديث (كريم 2026-12-28) — لازم على html مش body بس */
+html,body{overscroll-behavior-y:contain}
 body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden;min-height:100vh}
 html[lang=en] body{font-family:'Inter','Cairo',sans-serif}
 #fx{position:fixed;inset:0;z-index:-1;width:100%;height:100%;opacity:0;transition:opacity 1.2s}
@@ -680,7 +682,7 @@ html[data-keys="3"] #swipe{bottom:calc(100px + env(safe-area-inset-bottom))}
 
 <script>
 var LAB=false;
-var BUILD='202612272022'; /* بيتغيّر مع كل رفع، والصفحة المفتوحة بتعرف إن فيه نسخة جديدة */ /* لوحة المعاينة: تتقفل قبل الرفع */
+var BUILD='202612280300'; /* بيتغيّر مع كل رفع، والصفحة المفتوحة بتعرف إن فيه نسخة جديدة */ /* لوحة المعاينة: تتقفل قبل الرفع */
 var L='ar';
 var KM={wa:'201070804071',api:'https://script.google.com/macros/s/AKfycbw9Vvkt-F3L26bCXiLAbSN2984ierqxCQNHcdG8vHZdAjcNYV335GxcDNjMo1_q0QCmHg/exec',media:[],
  status:{mode:'auto',from:10,to:24,on:['متاح للرد دلوقتي','Available to reply now'],off:['هرد عليك من الساعة ١٠ الصبح',"I'll reply from 10 AM"]},
